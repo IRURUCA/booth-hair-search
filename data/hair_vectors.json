@@ -1164,14 +1164,6 @@
     "parted_bangs": 0.0537,
     "short_hair": 0.3987
   },
-  "8484159": {
-    "hair_between_eyes": 0.2744,
-    "hair_over_one_eye": 0.1168,
-    "long_hair": 0.1575,
-    "medium_hair": 0.0561,
-    "short_hair": 0.29,
-    "side_ponytail": 0.0666
-  },
   "8596974": {
     "ahoge": 0.8982,
     "blunt_bangs": 0.0658,
@@ -1671,15 +1663,6 @@
     "long_hair": 0.3091,
     "medium_hair": 0.119,
     "short_hair": 0.1016
-  },
-  "8565990": {
-    "ahoge": 0.7822,
-    "long_hair": 0.8878,
-    "sidelocks": 0.0849,
-    "swept_bangs": 0.0617,
-    "twintails": 0.0935,
-    "two_side_up": 0.5676,
-    "very_long_hair": 0.1361
   },
   "8548126": {
     "blunt_bangs": 0.0556,
@@ -23099,5 +23082,422 @@
     "messy_hair": 0.2454,
     "short_hair": 0.1051,
     "wavy_hair": 0.1113
+  },
+  "9139109": {
+    "hair_between_eyes": 0.4865,
+    "medium_hair": 0.387,
+    "messy_hair": 0.3796,
+    "parted_bangs": 0.0523,
+    "short_hair": 0.4995
+  },
+  "9155734": {
+    "long_hair": 0.5594,
+    "low_twintails": 0.6679,
+    "parted_bangs": 0.0765,
+    "sidelocks": 0.0564,
+    "twintails": 0.8361
+  },
+  "9106817": {
+    "long_hair": 0.574,
+    "low_twintails": 0.6205,
+    "medium_hair": 0.0683,
+    "short_twintails": 0.0699,
+    "sidelocks": 0.0571,
+    "twintails": 0.8107
+  },
+  "9155701": {
+    "bob_cut": 0.0567,
+    "hair_between_eyes": 0.2934,
+    "hair_over_one_eye": 0.0697,
+    "short_hair": 0.7503
+  },
+  "9106106": {
+    "bob_cut": 0.0651,
+    "hair_between_eyes": 0.5088,
+    "short_hair": 0.815
+  },
+  "9158207": {
+    "short_hair": 0.8764
+  },
+  "9154991": {
+    "hair_between_eyes": 0.0525,
+    "high_ponytail": 0.2264,
+    "long_hair": 0.8095,
+    "ponytail": 0.7408,
+    "very_long_hair": 0.0505
+  },
+  "9065632": {
+    "blunt_bangs": 0.0738,
+    "crossed_bangs": 0.0846,
+    "hair_between_eyes": 0.3402,
+    "hair_bun": 0.0712,
+    "hair_intakes": 0.1549,
+    "long_hair": 0.6288,
+    "medium_hair": 0.2659,
+    "ponytail": 0.2372,
+    "short_hair": 0.085,
+    "sidelocks": 0.2528
+  },
+  "9150033": {
+    "blunt_bangs": 0.7945,
+    "blunt_ends": 0.114,
+    "bob_cut": 0.6341,
+    "short_hair": 0.8182
+  },
+  "9148914": {},
+  "9133654": {
+    "hair_between_eyes": 0.6748,
+    "hair_bun": 0.74,
+    "long_bangs": 0.0617,
+    "long_hair": 0.0868,
+    "medium_hair": 0.5526,
+    "short_hair": 0.2107,
+    "sidelocks": 0.0589,
+    "single_hair_bun": 0.6189
+  },
+  "9117831": {
+    "bob_cut": 0.2004,
+    "medium_hair": 0.1065,
+    "parted_bangs": 0.1694,
+    "parted_hair": 0.0928,
+    "short_hair": 0.8167
+  },
+  "9145590": {
+    "ahoge": 0.0517,
+    "crossed_bangs": 0.1036,
+    "double-parted_bangs": 0.0527,
+    "hair_between_eyes": 0.7613,
+    "hair_intakes": 0.7232,
+    "long_hair": 0.9433,
+    "low-tied_sidelocks": 0.1208,
+    "sidelocks": 0.3628,
+    "very_long_hair": 0.3775
+  },
+  "8525826": {
+    "blunt_bangs": 0.1662,
+    "hair_between_eyes": 0.0694,
+    "long_hair": 0.5356,
+    "medium_hair": 0.3248
+  },
+  "9142523": {
+    "blunt_bangs": 0.2362,
+    "braid": 0.0959,
+    "hair_between_eyes": 0.0539,
+    "hair_intakes": 0.3153,
+    "hair_rings": 0.7776,
+    "long_hair": 0.8464,
+    "low_twintails": 0.1065,
+    "sidelocks": 0.2366,
+    "twintails": 0.7016,
+    "very_long_hair": 0.1242
+  },
+  "9143734": {
+    "blunt_bangs": 0.2991,
+    "hair_intakes": 0.1301,
+    "long_hair": 0.8342,
+    "low_twintails": 0.2563,
+    "sidelocks": 0.1389,
+    "twintails": 0.463,
+    "wavy_hair": 0.153
+  },
+  "9133101": {
+    "ahoge": 0.4724,
+    "blunt_bangs": 0.2335,
+    "long_hair": 0.8406,
+    "sidelocks": 0.0964,
+    "twintails": 0.4034,
+    "two_side_up": 0.2238,
+    "very_long_hair": 0.0653,
+    "wavy_hair": 0.1317
+  },
+  "9141412": {
+    "braid": 0.2632,
+    "hair_bun": 0.2426,
+    "hair_rings": 0.4167,
+    "half_updo": 0.0797,
+    "long_hair": 0.9136,
+    "parted_bangs": 0.5908,
+    "sidelocks": 0.0981,
+    "single_hair_bun": 0.0666,
+    "very_long_hair": 0.4512
+  },
+  "9143341": {
+    "blunt_bangs": 0.3188,
+    "hair_bun": 0.8513,
+    "long_hair": 0.0743,
+    "short_hair": 0.1578,
+    "sidelocks": 0.1188,
+    "single_hair_bun": 0.6445
+  },
+  "9142254": {
+    "blunt_bangs": 0.6883,
+    "long_hair": 0.8537,
+    "one_side_up": 0.2705,
+    "side_ponytail": 0.0629,
+    "sidelocks": 0.0547,
+    "twintails": 0.6919,
+    "two_side_up": 0.0923,
+    "very_long_hair": 0.2513
+  },
+  "9143261": {
+    "hair_over_one_eye": 0.713,
+    "medium_hair": 0.2152,
+    "short_hair": 0.6493
+  },
+  "9117869": {
+    "blunt_bangs": 0.0707,
+    "hair_between_eyes": 0.2237,
+    "hair_intakes": 0.0899,
+    "long_hair": 0.8709,
+    "sidelocks": 0.1802
+  },
+  "9142170": {
+    "ahoge": 0.5614,
+    "blunt_bangs": 0.4329,
+    "medium_hair": 0.1636,
+    "short_hair": 0.4998
+  },
+  "9117128": {
+    "medium_hair": 0.084,
+    "parted_bangs": 0.3084,
+    "short_hair": 0.5714
+  },
+  "9121885": {
+    "ahoge": 0.1827,
+    "hair_between_eyes": 0.4219,
+    "hair_over_one_eye": 0.2377,
+    "long_bangs": 0.0715,
+    "long_hair": 0.4317,
+    "medium_hair": 0.2634,
+    "messy_hair": 0.0647,
+    "sidelocks": 0.0723
+  },
+  "9139146": {
+    "hair_between_eyes": 0.4313,
+    "hair_intakes": 0.0709,
+    "long_hair": 0.8688,
+    "sidelocks": 0.1137,
+    "twintails": 0.8979,
+    "very_long_hair": 0.4396
+  },
+  "9126080": {
+    "hair_between_eyes": 0.1103,
+    "high_ponytail": 0.4784,
+    "long_hair": 0.7674,
+    "ponytail": 0.5796,
+    "sidelocks": 0.1437
+  },
+  "9139035": {
+    "hair_between_eyes": 0.4714,
+    "short_hair": 0.7765
+  },
+  "9129098": {
+    "ahoge": 0.0504,
+    "hair_between_eyes": 0.5549,
+    "hair_intakes": 0.0824,
+    "long_hair": 0.929,
+    "low_ponytail": 0.3215,
+    "ponytail": 0.3583,
+    "sidelocks": 0.1791,
+    "very_long_hair": 0.3823
+  },
+  "9123315": {
+    "ahoge": 0.0912,
+    "hair_between_eyes": 0.4257,
+    "hair_intakes": 0.1796,
+    "long_hair": 0.8946,
+    "low_twintails": 0.0693,
+    "ponytail": 0.1517,
+    "sidelocks": 0.1984,
+    "twintails": 0.6723,
+    "very_long_hair": 0.7764
+  },
+  "9137471": {
+    "ahoge": 0.3357,
+    "antenna_hair": 0.0826,
+    "hair_intakes": 0.1408,
+    "long_hair": 0.9257,
+    "sidelocks": 0.0699,
+    "very_long_hair": 0.1665
+  },
+  "9111828": {
+    "blunt_bangs": 0.0949,
+    "braided_hair_rings": 0.0662,
+    "hair_between_eyes": 0.1216,
+    "hair_bun": 0.0524,
+    "hair_rings": 0.7173,
+    "long_hair": 0.8706,
+    "one_side_up": 0.0569,
+    "sidelocks": 0.2021,
+    "single_hair_ring": 0.0806,
+    "swept_bangs": 0.071,
+    "very_long_hair": 0.2202,
+    "wavy_hair": 0.0559
+  },
+  "9106401": {
+    "ahoge": 0.1993,
+    "hair_between_eyes": 0.2527,
+    "hair_intakes": 0.2702,
+    "medium_hair": 0.333,
+    "short_hair": 0.6161,
+    "sidelocks": 0.1172
+  },
+  "9131659": {
+    "ahoge": 0.7659,
+    "braid": 0.0597,
+    "crossed_bangs": 0.1526,
+    "hair_between_eyes": 0.4923,
+    "hair_intakes": 0.2183,
+    "long_hair": 0.8891,
+    "sidelocks": 0.121,
+    "very_long_hair": 0.0889
+  },
+  "9137404": {
+    "blunt_bangs": 0.6911,
+    "double_bun": 0.9011,
+    "hair_bun": 0.8678,
+    "hime_cut": 0.0642,
+    "long_hair": 0.9179,
+    "sidelocks": 0.1264,
+    "straight_hair": 0.0612,
+    "twintails": 0.1544,
+    "very_long_hair": 0.4162
+  },
+  "9137873": {
+    "ahoge": 0.6799,
+    "antenna_hair": 0.0974,
+    "blunt_bangs": 0.1837,
+    "braid": 0.2047,
+    "cone_hair_bun": 0.0728,
+    "double_bun": 0.2951,
+    "hair_between_eyes": 0.1041,
+    "hair_bun": 0.3602,
+    "hair_intakes": 0.4851,
+    "hair_rings": 0.086,
+    "heart_ahoge": 0.0658,
+    "long_hair": 0.911,
+    "low_twintails": 0.2019,
+    "medium_hair": 0.0991,
+    "one_side_up": 0.0565,
+    "ponytail": 0.3629,
+    "short_hair": 0.2412,
+    "short_twintails": 0.0567,
+    "side_ponytail": 0.0747,
+    "sidelocks": 0.0974,
+    "single_side_bun": 0.0502,
+    "twin_braids": 0.1106,
+    "twintails": 0.4915,
+    "two_side_up": 0.4705,
+    "very_long_hair": 0.6945
+  },
+  "9136940": {
+    "hair_bun": 0.0577,
+    "long_hair": 0.8368,
+    "side_ponytail": 0.1865,
+    "single_hair_bun": 0.0524
+  },
+  "9132854": {
+    "hair_between_eyes": 0.2371,
+    "hair_flaps": 0.0968,
+    "long_hair": 0.4104,
+    "short_hair": 0.1204,
+    "short_hair_with_long_locks": 0.7796,
+    "sidelocks": 0.6874
+  },
+  "9131945": {
+    "blunt_bangs": 0.5289,
+    "bob_cut": 0.7588,
+    "medium_hair": 0.2417,
+    "short_hair": 0.7684
+  },
+  "9132660": {
+    "ahoge": 0.8539,
+    "blunt_bangs": 0.3988,
+    "braid": 0.6783,
+    "hair_between_eyes": 0.654,
+    "hair_intakes": 0.2499,
+    "long_hair": 0.8562,
+    "low_twin_braids": 0.0565,
+    "medium_hair": 0.095,
+    "messy_hair": 0.0727,
+    "short_hair": 0.0936,
+    "sidelocks": 0.1414,
+    "twin_braids": 0.5759,
+    "twintails": 0.0735,
+    "wavy_hair": 0.0792
+  },
+  "9132596": {
+    "ahoge": 0.1518,
+    "blunt_bangs": 0.0624,
+    "braid": 0.8436,
+    "braided_ponytail": 0.1754,
+    "hair_intakes": 0.1364,
+    "long_hair": 0.8097,
+    "side_braid": 0.0864,
+    "sidelocks": 0.1219,
+    "single_braid": 0.5341
+  },
+  "9132427": {
+    "dreadlocks": 0.993,
+    "hair_over_one_eye": 0.1468,
+    "long_hair": 0.0851,
+    "medium_hair": 0.0559,
+    "short_hair": 0.093
+  },
+  "9131060": {
+    "ahoge": 0.0705,
+    "blunt_bangs": 0.0677,
+    "hair_between_eyes": 0.4537,
+    "long_hair": 0.8996,
+    "sidelocks": 0.0883,
+    "twintails": 0.1048,
+    "two_side_up": 0.2952,
+    "wavy_hair": 0.088
+  },
+  "9128218": {
+    "hair_between_eyes": 0.485,
+    "long_hair": 0.0535,
+    "short_hair": 0.6009,
+    "side_ponytail": 0.4972
+  },
+  "9106593": {
+    "ahoge": 0.1709,
+    "crossed_bangs": 0.0522,
+    "hair_between_eyes": 0.4088,
+    "hair_flaps": 0.0895,
+    "hair_intakes": 0.1675,
+    "long_hair": 0.8166,
+    "low_ponytail": 0.4413,
+    "low_twintails": 0.0873,
+    "ponytail": 0.4275,
+    "sidelocks": 0.2639,
+    "twintails": 0.0657
+  },
+  "9065401": {
+    "ahoge": 0.1972,
+    "braid": 0.7894,
+    "crown_braid": 0.0936,
+    "long_hair": 0.6947,
+    "one_side_up": 0.0549,
+    "ponytail": 0.0654,
+    "side_braid": 0.1587,
+    "side_ponytail": 0.361,
+    "sidelocks": 0.0992,
+    "single_braid": 0.1234
+  },
+  "9123201": {
+    "bob_cut": 0.1053,
+    "hair_between_eyes": 0.2053,
+    "short_hair": 0.8983
+  },
+  "9122667": {
+    "crossed_bangs": 0.8185,
+    "hair_between_eyes": 0.8289,
+    "long_hair": 0.1572,
+    "low_twintails": 0.0843,
+    "medium_hair": 0.3348,
+    "short_hair": 0.085,
+    "sidelocks": 0.1396,
+    "twintails": 0.0941
   }
 }
