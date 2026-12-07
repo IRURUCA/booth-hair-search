@@ -4530,16 +4530,6 @@
     "has_vrchat_badge": true
   },
   {
-    "product_id": "8346354",
-    "name": "F.01/Shadow Hair",
-    "url": "https://booth.pm/ja/items/8346354",
-    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/944ff09d-a9cc-4ca5-bbf7-72278dab9640/i/8346354/a03e1927-fec4-450c-a341-3cf26089a70e_base_resized.jpg",
-    "shop_name": "From.MUTE",
-    "shop_url": "https://from-mute.booth.pm/",
-    "price": 800,
-    "has_vrchat_badge": true
-  },
-  {
     "product_id": "8321978",
     "name": "【4アバター対応ヘアモデル】ねおきセミロング",
     "url": "https://booth.pm/ja/items/8321978",
@@ -4847,26 +4837,6 @@
     "shop_name": "ななしショップ",
     "shop_url": "https://nanashi6shop.booth.pm/",
     "price": 600,
-    "has_vrchat_badge": true
-  },
-  {
-    "product_id": "8318813",
-    "name": "【マリシア対応】HairSet_003",
-    "url": "https://booth.pm/ja/items/8318813",
-    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/a6c88b45-fb03-4d92-a251-3c1c87984547/i/8318813/6b07e826-983b-4d4e-980f-1426c7cc5588_base_resized.jpg",
-    "shop_name": "Akishiki",
-    "shop_url": "https://akishiki.booth.pm/",
-    "price": 700,
-    "has_vrchat_badge": true
-  },
-  {
-    "product_id": "8318748",
-    "name": "【マリシア対応】HairSet_002",
-    "url": "https://booth.pm/ja/items/8318748",
-    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/a6c88b45-fb03-4d92-a251-3c1c87984547/i/8318748/74dc9e9c-e266-4a45-8bbf-ae7b8fb411bc_base_resized.jpg",
-    "shop_name": "Akishiki",
-    "shop_url": "https://akishiki.booth.pm/",
-    "price": 700,
     "has_vrchat_badge": true
   },
   {
@@ -28246,6 +28216,286 @@
     "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/81d3e981-904d-4bf9-b032-1979db92a2e0/i/9166375/573523d5-3781-4801-9dc3-e73b396a834b_base_resized.jpg",
     "shop_name": "宵の会",
     "shop_url": "https://yoinokai.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "8983916",
+    "name": "Long Layered Hair",
+    "url": "https://booth.pm/ja/items/8983916",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/f064a411-6ab2-4f2f-a69d-a5d019b3d2bc/i/8983916/ca327c12-113b-42ad-9981-8ad447161f14_base_resized.jpg",
+    "shop_name": "sunnyM",
+    "shop_url": "https://sunnym.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "8579409",
+    "name": "【🎉12/9 17時発売予定】LadyModeHair【11Avatar対応】【VRC想定】",
+    "url": "https://booth.pm/ja/items/8579409",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/3cafeb43-5a51-4b8b-b815-0102fd42dd0f/i/8579409/b895c1be-0a8c-4346-84eb-171d5d4cad9a_base_resized.jpg",
+    "shop_name": "POTATO CLOSET",
+    "shop_url": "https://potatocloset.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9313369",
+    "name": "【VRC想定】めかくれキノコ",
+    "url": "https://booth.pm/ja/items/9313369",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/0da13b60-1e85-4f53-920c-30aaa4feaf45/i/9313369/5ee642c6-7b8e-4dc3-9afb-98413c35390c_base_resized.jpg",
+    "shop_name": "ebina-shop",
+    "shop_url": "https://ebina-shop.booth.pm/",
+    "price": 600,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9198079",
+    "name": "【期間限定無料】Twin Bun Long Hair【8 + 1 avatars】",
+    "url": "https://booth.pm/ja/items/9198079",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/81d3e981-904d-4bf9-b032-1979db92a2e0/i/9198079/57454d1b-8558-40e8-9e80-d1fb9709e4ad_base_resized.jpg",
+    "shop_name": "宵の会",
+    "shop_url": "https://yoinokai.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9299629",
+    "name": "ふらじるきゃっとへあー",
+    "url": "https://booth.pm/ja/items/9299629",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/6ed6a8c6-6235-4502-8bd6-b5735cfab512/i/9299629/f70be067-ec3d-47a5-88bc-e4c047dd4f4e_base_resized.jpg",
+    "shop_name": "wadatumi_mp4",
+    "shop_url": "https://akairoookunn.booth.pm/",
+    "price": 100,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9294265",
+    "name": "【SALE🎀Lapwing対応】sotohane【VRChat】",
+    "url": "https://booth.pm/ja/items/9294265",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/bacc5c85-4b40-46e4-9b4b-a34895755bb1/i/9294265/e1f681db-9acb-4621-8f5f-2ddf87173ef0_base_resized.jpg",
+    "shop_name": "-suku-",
+    "shop_url": "https://tousuku.booth.pm/",
+    "price": 490,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9171985",
+    "name": "Half angel 販売セール中！109アバター対応",
+    "url": "https://booth.pm/ja/items/9171985",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/33ba6ee1-618d-474f-ada1-91270d6bfdad/i/9171985/8b2a6188-fd55-408e-b3ca-aaaf298ba4e5_base_resized.jpg",
+    "shop_name": "mochipun",
+    "shop_url": "https://mochipun.booth.pm/",
+    "price": 300,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9291474",
+    "name": "【Blender / 3Dモデル制作向け】パラメーター調整＆UV展開済み 三つ編みジェネレーター",
+    "url": "https://booth.pm/ja/items/9291474",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/368a7cc9-3f1c-4952-a0a6-ec9c4436d824/i/9291474/73ceb3f4-9314-4a24-8505-5173c21f22ac_base_resized.jpg",
+    "shop_name": "Ambition-Factory",
+    "shop_url": "https://ambition-factory.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": false
+  },
+  {
+    "product_id": "9298245",
+    "name": "【7アバター対応】ST Feather Wolf Hair【発売記念セール】",
+    "url": "https://booth.pm/ja/items/9298245",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/aac91a96-3ed0-487a-b0d9-bf2e130a7316/i/9298245/a49acc37-2973-4dca-8915-3d364f78bf27_base_resized.jpg",
+    "shop_name": "Shiba Tailor",
+    "shop_url": "https://xseiranx.booth.pm/",
+    "price": 300,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9297901",
+    "name": "【無料】ハートのアホ毛ツインテール【ゆめか Yumeka用の髪型・試作版 v0.9.4】",
+    "url": "https://booth.pm/ja/items/9297901",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/9844effc-961d-43df-9fc0-22bb3a8d613b/i/9297901/5d2c478c-d917-465a-ae88-f1fa4755e05b_base_resized.jpg",
+    "shop_name": "ポチ録",
+    "shop_url": "https://pochiroku.booth.pm/",
+    "price": 0,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9296259",
+    "name": "Snow Bunny’s Layered Hair",
+    "url": "https://booth.pm/ja/items/9296259",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/ab68c198-9544-4e1b-8a17-292fc1e3fd53/i/9296259/8c8f2f9a-1f7a-47a3-a989-8135b6a602fd_base_resized.jpg",
+    "shop_name": "Oore",
+    "shop_url": "https://oore.booth.pm/",
+    "price": 1000,
+    "has_vrchat_badge": false
+  },
+  {
+    "product_id": "9246730",
+    "name": "【୨୧ SALE ୨୧】Miluffy Hair【15アバター対応】",
+    "url": "https://booth.pm/ja/items/9246730",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/4f86893b-9029-468d-8a29-57c925124b73/i/9246730/802d6e83-6c20-4578-abcf-c60ff6121115_base_resized.jpg",
+    "shop_name": "sunooshop",
+    "shop_url": "https://sunooshop.booth.pm/",
+    "price": 690,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9218025",
+    "name": "発売記念SALE🍭金平糖ボブヘア🌟Confeito Bob Hair",
+    "url": "https://booth.pm/ja/items/9218025",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/f7265526-84e6-47a2-a5e1-3934b7576788/i/9218025/5e6a99e5-079b-4fd4-8536-1f75d7c9a3d1_base_resized.jpg",
+    "shop_name": "Яi-bon*2",
+    "shop_url": "https://ri-bon2.booth.pm/",
+    "price": 800,
+    "has_vrchat_badge": false
+  },
+  {
+    "product_id": "9293812",
+    "name": "ポチッとするだけ！ヘアカラナビ130色＋カスタムカラーツール【ヴィヴィアン専用】",
+    "url": "https://booth.pm/ja/items/9293812",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/66406bb1-7932-493b-91f3-68a9f6c138fc/i/9293812/0a4a9ed7-bc41-4e5d-87e8-cd6b2a3dcde3_base_resized.jpg",
+    "shop_name": "Atelier_Cloveria",
+    "shop_url": "https://atelier-cloveria.booth.pm/",
+    "price": 300,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9211542",
+    "name": "✨Sale✨【13アバター対応 VRC Hair】Kagari",
+    "url": "https://booth.pm/ja/items/9211542",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/76f61988-1822-4fc6-a48f-31b6bcd379b7/i/9211542/e8f7f562-65ea-44cd-b03d-ba5c83ed36b7_base_resized.jpg",
+    "shop_name": "MariYuri",
+    "shop_url": "https://mariyuri.booth.pm/",
+    "price": 800,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9245285",
+    "name": "【販売開始記念セール】17アバター対応 # MOSH PIT ⊿",
+    "url": "https://booth.pm/ja/items/9245285",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/91852eba-03a8-4080-9f63-e9623311c57d/i/9245285/0a594511-d4ec-435b-be81-6dadaf2a1872_base_resized.jpg",
+    "shop_name": "#EverSlumber⊿",
+    "shop_url": "https://everslumber.booth.pm/",
+    "price": 590,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9272256",
+    "name": "とろふわツイン",
+    "url": "https://booth.pm/ja/items/9272256",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/4e6e372d-f626-416b-beec-b0f50d2c2743/i/9272256/df78748f-76e3-4dca-a9de-c135ec816429_base_resized.jpg",
+    "shop_name": "QuQu",
+    "shop_url": "https://sonovr.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9289759",
+    "name": "【Lapwing/Grus】Romantic Curl Hair【3D hairstyle】",
+    "url": "https://booth.pm/ja/items/9289759",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/40133c44-60da-4e92-8ffb-49c08a4ea35e/i/9289759/25d3a135-476e-4e00-ab42-e7b3450beb71_base_resized.jpg",
+    "shop_name": "lunvelle",
+    "shop_url": "https://lunvelle.booth.pm/",
+    "price": 900,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9289083",
+    "name": "ヴィオステラ向けHair「Wistertale」",
+    "url": "https://booth.pm/ja/items/9289083",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/8914bfbc-da91-4969-988b-cd754afbb6ab/i/9289083/5bc54e90-036b-4d4d-a472-50ad4613048c_base_resized.jpg",
+    "shop_name": "ROZIURA雑貨店",
+    "shop_url": "https://logical0010.booth.pm/",
+    "price": 800,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9282692",
+    "name": "👽SALE👽【22 avatars】【VRC Hair】SP-012",
+    "url": "https://booth.pm/ja/items/9282692",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/f0b1ad24-9ba4-4f1e-9500-2ec753385998/i/9282692/0edc2fa8-3e31-4508-a9a1-a15960e55768_base_resized.jpg",
+    "shop_name": "siropapa",
+    "shop_url": "https://siropapa.booth.pm/",
+    "price": 890,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9286276",
+    "name": "【17アバター対応】NaturalGazeHair032",
+    "url": "https://booth.pm/ja/items/9286276",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/49a6efae-88ef-4d0f-8c85-c95c1efbbb5f/i/9286276/6e0fdd82-3446-4eba-834d-25a83dddff41_base_resized.jpg",
+    "shop_name": "Natural Gaze",
+    "shop_url": "https://naturalshop.booth.pm/",
+    "price": 1000,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9040853",
+    "name": "Nyar Hair Set",
+    "url": "https://booth.pm/ja/items/9040853",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/6ed6a8c6-6235-4502-8bd6-b5735cfab512/i/9040853/fd1561b4-435b-4309-8ba0-c02ccb885547_base_resized.jpg",
+    "shop_name": "wadatumi_mp4",
+    "shop_url": "https://akairoookunn.booth.pm/",
+    "price": 0,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9197998",
+    "name": "【セール中】Single Knot Long Hair【8 + 1 avatars】",
+    "url": "https://booth.pm/ja/items/9197998",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/81d3e981-904d-4bf9-b032-1979db92a2e0/i/9197998/86c45d1e-e3f0-48c6-9f04-ab6c82e53798_base_resized.jpg",
+    "shop_name": "宵の会",
+    "shop_url": "https://yoinokai.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9279136",
+    "name": "12/3~期間限定半額！【髪型】そとはねおおかみ（まめひなた・キプフェル）",
+    "url": "https://booth.pm/ja/items/9279136",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/0336c3d9-5ace-470f-bcef-8d23e696762f/i/9279136/14b1b0d6-c4a4-4919-a648-bc0bf13f034b_base_resized.jpg",
+    "shop_name": "そらねこのアトリエ",
+    "shop_url": "https://mossansky.booth.pm/",
+    "price": 500,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9271817",
+    "name": "『Last Day 𝕆𝕟 𝕊𝕒𝕝𝕖!!』 ☁︎ 𝘊𝘭𝘰𝘶𝘥 𝘏𝘢𝘪𝘳 ☁︎ 𝑭𝑶𝑹 𝒌𝒊𝒑𝒇𝒆𝒍   #𝕳𝖔𝖗𝖓 #𝕯𝖊𝖛𝖎𝖑 #𝕶𝖔𝖆𝖐𝖚𝖒𝖆",
+    "url": "https://booth.pm/ja/items/9271817",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/138dad63-2928-462b-83ee-2bbf877de6d5/i/9271817/779f2db2-fa11-4c03-ae89-ea58938718a8_base_resized.jpg",
+    "shop_name": "☁︎",
+    "shop_url": "https://fuwa-ri.booth.pm/",
+    "price": 600,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9214600",
+    "name": "SALE-12/13【17avatars】MG05 Goofy Twintail グーフィーツインテール",
+    "url": "https://booth.pm/ja/items/9214600",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/c5e6844a-ba03-4687-b151-0c585611ef7a/i/9214600/cf8c579a-84de-4f89-8eed-58ee359c0d1b_base_resized.jpg",
+    "shop_name": "megana",
+    "shop_url": "https://megana.booth.pm/",
+    "price": 800,
+    "has_vrchat_badge": false
+  },
+  {
+    "product_id": "9226667",
+    "name": "【20アバター対応】 PonPon Twin Hair【VRChat】",
+    "url": "https://booth.pm/ja/items/9226667",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/0d5d2368-184d-4fe8-822c-208112209f56/i/9226667/f9b2f8d4-c011-45b7-a716-5d6bbff45d89_base_resized.jpg",
+    "shop_name": "VAVEL",
+    "shop_url": "https://vavel.booth.pm/",
+    "price": 800,
+    "has_vrchat_badge": true
+  },
+  {
+    "product_id": "9265229",
+    "name": "【アバター不問・フィット調整式】AnyFit Bob Hair｜シェイプキー24種・帽子用縮小・PhysBone自動設定【VRChat想定】",
+    "url": "https://booth.pm/ja/items/9265229",
+    "thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/5af6b4c1-1e81-482e-a612-9f588a5c1096/i/9265229/d0b96886-4d10-4989-b907-a67e82718bb0_base_resized.jpg",
+    "shop_name": "ルミノート",
+    "shop_url": "https://luminote.booth.pm/",
     "price": 500,
     "has_vrchat_badge": true
   }
